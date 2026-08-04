@@ -75,8 +75,15 @@ Data-Analyzer-and-Transformer/
 ├── README.md
 └── images/
       ├── menu.png
-      ├── statistics.png
+      ├── Dataset statistics.png
       └── sorting.png
+      └── 1D array.png
+      └── 2D array.png
+      └── display 2D array.png
+      └── unique value.png
+      └── lambda filter.png
+      └── fibonacci.png
+      └── exit screen.png
 
 8.Screenshot
 
@@ -88,7 +95,7 @@ Data-Analyzer-and-Transformer/
 
 ### Dataset Statistics
 
-![Statistics](images/statistics.png)
+![Statistics](images/Dataset_statistics.png)
 
 9.Sample Output
 ===================================
