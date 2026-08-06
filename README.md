@@ -133,8 +133,6 @@ DATA ANALYZER & TRANSFORMER
 
 **Vaibhavi Khokhani**
 
-BCA Student | Python Developer | AI Learner
-
 GitHub: https://github.com/vaibhavi743
 
 13.Footer
