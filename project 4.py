@@ -2,6 +2,7 @@ print("Welcome to the Data Analyzer and Tranformer program")
 dataset = []
 dataset_2d = []
 def input_1d():
+    """Takes input from the user and stores the elements in a 1D array."""
     global dataset
     n = int(input("Enter number of elements: "))
     dataset = []
@@ -11,6 +12,7 @@ def input_1d():
     print("\n1D Array Stored Successfully.")
     print(dataset)
 def input_2d():
+    """Takes input from the user and stores the elements in a 2D array."""
     global dataset_2d
     rows = int(input("Enter number of rows: "))
     cols = int(input("Enter number of columns: "))
@@ -24,6 +26,7 @@ def input_2d():
         dataset_2d.append(row)
     print("\n2D Array Stored Successfully.")
 def display_2d():
+    """Displays the stored 2D array in a formatted form."""
     if len(dataset_2d) == 0:
         print("No 2D Array Available.")
         return
@@ -33,11 +36,13 @@ def display_2d():
             print(f"{value:5}", end="")
         print()
 def show_docs():
+    """Displays the documentation of selected functions."""
     print("\nFunction Documentation\n")
     print(input_1d.__doc__)
     print(input_2d.__doc__)
     print(display_2d.__doc__)
 def display_summary():
+    """Displays a summary of the 1D dataset."""
     if len(dataset) == 0:
         print("\nNo 1D Array Available.")
         return
@@ -50,6 +55,7 @@ def display_summary():
     print("Average        :", round(sum(dataset)/len(dataset), 2))
 
 def calculate_average():
+    """Calculates and displays the average of the dataset."""
     if len(dataset) == 0:
         print("\nNo Data Available.")
         return
@@ -61,6 +67,7 @@ def calculate_average():
     print("\nAverage =", round(average, 2))
 
 def find_duplicates():
+    """Finds and displays duplicate values in the dataset."""
     if len(dataset) == 0:
         print("\nNo Data Available.")
         return
@@ -74,6 +81,7 @@ def find_duplicates():
         print("\nNo Duplicate Values Found.")
 
 def display_unique():
+    """Finds and displays unique values in the dataset."""
     if len(dataset) == 0:
         print("\nNo Data Available.")
         return
@@ -84,6 +92,7 @@ def display_unique():
     print("\nUnique Values :", unique)
 
 def dataset_statistics():
+    """Calculates and returns basic statistics of the dataset."""
     if len(dataset) == 0:
         return None
     minimum = min(dataset)
@@ -93,6 +102,7 @@ def dataset_statistics():
     return minimum, maximum, total, average
 
 def display_statistics():
+    """Displays the statistics of the dataset."""
     result = dataset_statistics()
     if result is None:
         print("\nNo Data Available.")
@@ -105,6 +115,7 @@ def display_statistics():
     print("Average :", round(average, 2))       
 
 def add_numbers(*args):
+    """Adds numbers passed using variable-length positional arguments."""
     if len(args) == 0:
         print("\nNo numbers provided.")
         return
@@ -113,6 +124,7 @@ def add_numbers(*args):
     print("Total   :", total)
 
 def args_input():
+    """Takes numbers from the user and passes them using *args."""
     n = int(input("\nHow many numbers do you want to add? "))
     numbers = []
     for i in range(n):
@@ -121,11 +133,13 @@ def args_input():
     add_numbers(*numbers)
 
 def dataset_summary(**kwargs):
+    """Displays dataset information passed using variable-length keyword arguments."""
     print("\n===== DATASET SUMMARY =====")
     for key, value in kwargs.items():
         print(f"{key} : {value}")
 
 def kwargs_demo():
+    """Creates and displays a dataset summary using **kwargs."""
     if len(dataset) == 0:
         print("\nNo Dataset Available.")
         return
@@ -137,6 +151,7 @@ def kwargs_demo():
         Average=round(sum(dataset)/len(dataset), 2)
     )
 def show_all_docs():
+    """Displays the documentation of all major functions."""
     print("\n========== FUNCTION DOCUMENTATION ==========\n")
     print("input_1d()")
     print(input_1d.__doc__)
@@ -160,20 +175,24 @@ def show_all_docs():
     print(dataset_summary.__doc__)
 
 def factorial(n):
+    """Calculates the factorial of a number using recursion."""
     if n == 0 or n == 1:
         return 1
     return n * factorial(n - 1)
 def factorial_demo():
+    """Takes a number from the user and displays its factorial."""
     num = int(input("\nEnter a number: "))
     if num < 0:
         print("Factorial is not possible for negative numbers.")
         return
     print(f"Factorial of {num} = {factorial(num)}")
 def fibonacci(n):
+    """Returns the nth Fibonacci number using recursion."""
     if n <= 1:
         return n
     return fibonacci(n - 1) + fibonacci(n - 2)
 def fibonacci_demo():
+    """Takes the number of terms and displays the Fibonacci series."""
     n = int(input("\nEnter number of terms: "))
     if n <= 0:
         print("Enter a positive number.")
@@ -183,6 +202,7 @@ def fibonacci_demo():
         print(fibonacci(i), end=" ")
     print()
 def lambda_filter():
+    """Separates even and odd dataset values using lambda and filter."""
     if len(dataset) == 0:
         print("\nNo Dataset Available.")
         return
@@ -192,6 +212,7 @@ def lambda_filter():
     print("Even Numbers  :", even)
     print("Odd Numbers   :", odd)
 def sort_dataset():
+    """Sorts the dataset in ascending and descending order."""
     if len(dataset) == 0:
         print("\nNo Dataset Available.")
         return
@@ -205,6 +226,7 @@ def sort_dataset():
     print("Using sort()  :", temp)
 
 def menu():
+    """Displays the main menu and controls the project operations."""
     while True:
         print("\n" + "=" * 55)
         print("      DATA ANALYZER & TRANSFORMER")
